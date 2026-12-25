@@ -1,13 +1,13 @@
 # Offline Scanner: PDF & OCR (Stillpage) privacy policy
 
-Last updated: 22 December 2026
+Last updated: 25 December 2026
 
 **App:** Offline Scanner: PDF & OCR (called "Stillpage" inside the app)  
 **Google Play package name:** app.stillpage  
 **Developer:** ByteCraftDZ  
 **Contact:** restsofts@gmail.com
 
-This is the privacy policy for the Android app "Offline Scanner: PDF & OCR", also known as Stillpage, published on Google Play by ByteCraftDZ. "We" means ByteCraftDZ. The app is also listed under translated names, such as "Scanner hors ligne : PDF, OCR" and "Scanner Offline: PDF & OCR".
+This is the privacy policy for the Android app "Offline Scanner: PDF & OCR", also known as Stillpage, published on Google Play by ByteCraftDZ. "We" means ByteCraftDZ. The app is also listed under translated names, such as "Scanner hors ligne : PDF, OCR", "Scanner Offline: PDF & OCR", "Scanner Offline: PDF e OCR", "Image to Word Converter & Scan", "Image to Excel, Word Converter", "Chuyển ảnh sang Word & Excel" and "ऑफलाइन स्कैनर: PDF और OCR".
 
 Stillpage is a document scanner that works entirely on your device.
 
