@@ -1,13 +1,13 @@
-# Image to Word, Excel Converter (Stillpage) privacy policy
+# Cam Document Scanner: PDF, OCR (Stillpage) privacy policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
-**App:** Image to Word, Excel Converter (called "Stillpage" inside the app)  
+**App:** Cam Document Scanner: PDF, OCR (called "Stillpage" inside the app)  
 **Google Play package name:** app.stillpage  
 **Developer:** ByteCraftDZ  
 **Contact:** restsofts@gmail.com
 
-This is the privacy policy for the Android app "Image to Word, Excel Converter", also known as Stillpage, published on Google Play by ByteCraftDZ. "We" means ByteCraftDZ. The app is also listed under translated names, such as "Convertir Image en Word, Excel", "Convertir Imagen a Word, Excel", "Foto e Imagem para Word, Excel", "Foto & Gambar ke Word, Excel", "Scanner Offline: PDF & OCR", "Scanner Offline: PDF e OCR", "Image to Word Converter & Scan", "Image to Excel, Word Converter", "Chuyển ảnh sang Word & Excel" and "ऑफलाइन स्कैनर: PDF और OCR". Until December 2026 it was called "Offline Scanner: PDF & OCR", and "Scanner hors ligne : PDF, OCR" in French.
+This is the privacy policy for the Android app "Cam Document Scanner: PDF, OCR", also known as Stillpage, published on Google Play by ByteCraftDZ. "We" means ByteCraftDZ. The app is also listed under translated names: "Scanner de Documents PDF, OCR", "Escáner de Documentos PDF, OCR", "Scanner de Documentos PDF, OCR", "Scan Dokumen Kamera: PDF, OCR", "Quét tài liệu: Scan PDF, OCR", "Scanner Offline: PDF & OCR", "Scanner Offline: PDF e OCR", "ماسح مستندات PDF بدون إنترنت" and "ऑफलाइन स्कैनर: PDF और OCR". Until December 2026 it was also called "Offline Scanner: PDF & OCR", "Scanner hors ligne : PDF, OCR", "Image to Word, Excel Converter", "Image to Word Converter & Scan", "Image to Excel, Word Converter", "Convertir Image en Word, Excel", "Convertir Imagen a Word, Excel", "Foto e Imagem para Word, Excel", "Foto & Gambar ke Word, Excel" and "Chuyển ảnh sang Word & Excel".
 
 Stillpage is a document scanner that works entirely on your device.
 
